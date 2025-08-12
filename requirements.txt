@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+aio-pika
+python-multipart
+python-dotenv
+aiofiles
+pytest
+httpx
+pytest-asyncio
